@@ -131,3 +131,29 @@ Cor Primária=Vermelho */
   width: 100%;
   height: 40rem;
 }
+
+.btn--primary{
+  background-color: var(--color-primary);
+  color: var(--color-text-main);
+
+}
+
+.btn--primary:hover{
+  background-color: var(--color-primary-hover);
+}
+
+.btn--outline{
+  background-color: transparent;
+  border: 0.1rem solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+
+.hero{
+  padding: 8rem 0;
+  min-height: calc(100vh - 7rem);
+  display: flex;
+  align-items: center;
+}
+
+
