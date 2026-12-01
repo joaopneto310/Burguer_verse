@@ -114,7 +114,7 @@ Cor Primária=Vermelho */
   margin-bottom: 2rem;
 }
 
-.hero__title . ::highlight{
+.hero__title .highlight{
   color: var(--color-secondary);
 }
 
